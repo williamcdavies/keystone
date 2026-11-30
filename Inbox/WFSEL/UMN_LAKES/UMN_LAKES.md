@@ -289,7 +289,7 @@ flowchart LR
  - [x] **Objective 1.1**: Define Calling Function
 
  ```sh
- python compute_umn_lakes_models.py --field [A4 | CL | SD] --n_harmonics <int> --rejection_direction ["none" | "lo" | "hi"] --rejection_threshold <int> <umn_lakes_product_directory_path> --output <output>
+ python compute_umn_lakes_models.py --n_harmonics <int> --rejection_direction ["none" | "lo" | "hi"] --rejection_threshold <int> --output <output> <umn_lakes_product_directory_path>
  ```
 
  - [x] **Objective 1.2**: Write `add_argument_umn_lakes_field` 
