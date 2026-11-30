@@ -286,4 +286,7 @@ flowchart LR
     M_1 & M_2 & M_3 & M_4 --> E[Models DataFrame]
 ```
 
- **Objective 1.1**:
+ **Objective 1.1**: Define calling function
+ ```
+ python compute_umn_lakes_models.py <umn_lakes_product_directory_path>--field [A4 | CL | SD]
+ ```
