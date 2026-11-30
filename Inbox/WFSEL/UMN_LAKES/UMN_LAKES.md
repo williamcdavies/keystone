@@ -294,5 +294,6 @@ flowchart LR
 
  - [x] **Objective 1.2**: Write `add_argument_umn_lakes_field` 
  - [x] **Objective 1.3**: Write `build_parser`
- - [x] **Objective 1.3**: Write `arguments_are_valid`
- - [ ] **Objective 1.3**: Write `main`
+ - [x] **Objective 1.4**: Write `arguments_are_valid`
+ - [x] **Objective 1.5**: Write `main`
+ - [ ] **Objective 1.6**: Write `build_umn_lakes_models_dataframe`
