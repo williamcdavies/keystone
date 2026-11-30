@@ -296,4 +296,5 @@ flowchart LR
  - [x] **Objective 1.3**: Write `build_parser`
  - [x] **Objective 1.4**: Write `arguments_are_valid`
  - [x] **Objective 1.5**: Write `main`
- - [ ] **Objective 1.6**: Write `build_umn_lakes_models_dataframe`
+ - [x] **Objective 1.6**: Write `build_umn_lakes_models_dataframe`
+ - [ ] **Objective 1.7**: Write `build_umn_lakes_models_row`
