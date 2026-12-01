@@ -299,3 +299,5 @@ flowchart LR
  - [x] **Objective 1.6**: Write `build_umn_lakes_models_dataframe`
  - [x] **Objective 1.7**: Write `build_umn_lakes_models_row`
  - [ ] **Objective 1.8**: Write `build_mathbf_X`
+ - [ ] **Objective 1.9**: Write `build_mathbf_y`
+ - [ ] **Objective 1.10**: Write `hants`
