@@ -285,20 +285,20 @@ flowchart LR
 `build_X`, `build_y`, and `HANTS` remain constant irrespective to the groupby key.
 
 ##### Development
-- **Objective 1.0**: Write  `compute_umn_lakes_models.py`.
+**Objective 1**: Write  `compute_umn_lakes_models.py`.
 
-The purpose of `compute_umn_lakes_models.py` is to compute a seasonal model for each logical group within `product_dataframe` for a given field (A4, CL, or SD). Grouping logic should be modular.
+The purpose of `compute_umn_lakes_models.py` is to apply `HANTS` for each logical group within `product_dataframe` for a given groupby key.
 
- - [x] **Objective 1.1**: Write `build_parser`
- - [x] **Objective 1.2**: Write `arguments_are_valid`
- - [x] **Objective 1.3**: Write `main`
- - [x] **Objective 1.4**: Write `build_umn_lakes_models_dataframe`
- - [x] **Objective 1.5**: Write `build_umn_lakes_models_row`
- - [x] **Objective 1.6**: Write `compute_umn_lakes_model`
- - [x] **Objective 1.7**: Write `build_X`
- - [x] **Objective 1.8**: Write `build_y`
- - [x] **Objective 1.9**: Write `build_fourier_basis`
- - [x] **Objective 1.10**: Write `HANTS`
+ - [x] **Step 1**: Write `build_parser`
+ - [x] **Steo 2**: Write `arguments_are_valid`
+ - [x] **Steo 3**: Write `main`
+ - [x] **Steo 4**: Write `build_umn_lakes_models_dataframe`
+ - [x] **Steo 5**: Write `build_umn_lakes_models_row`
+ - [x] **Steo 6**: Write `compute_umn_lakes_model`
+ - [x] **Steo 7**: Write `build_X`
+ - [x] **Steo 8**: Write `build_y`
+ - [x] **Steo 9**: Write `build_fourier_basis`
+ - [x] **Steo 10**: Write `HANTS`
 
-- [ ] Objective 2.0: Swap Out Field/ID/Year groupby Key for Field/ID/Smoke groupby Key
+**Objective 2**: Swap Out the default Field/ID/Year groupby Key for Field/ID/Smoke groupby Key
 
