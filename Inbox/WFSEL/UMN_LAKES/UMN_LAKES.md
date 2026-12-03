@@ -267,19 +267,19 @@ UMN_HANTS_N_v_R:
 No apparent correlation between number of events between observations (N) and the change in observation metric (Delta).
 
 #### HANTS (Iteration 2)
-Of the available methodologies, HANTS appears to be the most promising. However, the previous iteration was limited in its modularity. Therefore, a modular system of representing and solving the system, $\mathbf{y} = \matrix{X} \mathbf{ \beta }$, needs to be developed.
+Of the available methodologies, HANTS appears to be the most promising. However, the previous iteration was limited by its ability to a. Therefore, a modular system of representing and solving the system, $\mathbf{y} = \matrix{X} \mathbf{ \beta }$, needs to be developed.
 
 ##### Overview
 
-HANTS modularity can be implemented via a swappable groupby function. 
+HANTS modularity can be achieved by representing the 
 
 ```mermaid
 flowchart LR
-    S[Product DataFrame] --> |"pd.groupby()"| G_1[Group 1] & G_2[Group 2] & G_3[...] & G_4[Group n]
-    G_1 --> |"build_X()<br>build_y()<br>solve()"| M_1[Model 1]
-    G_2 --> |"build_X()<br>build_y()<br>solve()"| M_2[Model 2]
-    G_3 --> |"build_X()<br>build_y()<br>solve()"| M_3[...]
-    G_4 --> |"build_X()<br>build_y()<br>solve()"| M_4[Model n]
+    S[Product DataFrame] --> |"pd.groupby()"| G_1[Group 1] & G_2[Group 2] & G_3[...] & G_4[Group N]
+    G_1 --> |"build_X()<br>build_y()<br>HANTS()"| M_1[Model 1]
+    G_2 --> |"build_X()<br>build_y()<br>HANTS()"| M_2[Model 2]
+    G_3 --> |"build_X()<br>build_y()<br>HANTS()"| M_3[...]
+    G_4 --> |"build_X()<br>build_y()<br>HANTS()"| M_4[Model N]
     M_1 & M_2 & M_3 & M_4 --> E[Models DataFrame]
 ```
 
