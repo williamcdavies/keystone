@@ -270,7 +270,7 @@ No apparent correlation between number of events between observations (N) and th
 Of the available methodologies, HANTS appears to be the most promising. However, the previous iteration was limited in its modularity. Therefore, a modular system of representing and solving the system, $\mathbf{y} = \matrix{X} \mathbf{ \beta }$, needs to be developed.
 
 ##### Development
-- [x] **Objective 1**: Write  `compute_umn_lakes_models.py`.
+- [x] **Objective 1.0**: Write  `compute_umn_lakes_models.py`.
 
 The purpose of `compute_umn_lakes_models.py` is to compute a seasonal model for each logical group within `product_dataframe` for a given field (A4, CL, or SD). Grouping logic should be modular.
 
@@ -286,17 +286,16 @@ flowchart LR
     M_1 & M_2 & M_3 & M_4 --> E[Models DataFrame]
 ```
 
- - [x] **Objective 1.1**: Define Calling Functio
+ - [x] **Objective 1.1**: Write `build_parser`
+ - [x] **Objective 1.2**: Write `arguments_are_valid`
+ - [x] **Objective 1.3**: Write `main`
+ - [x] **Objective 1.4**: Write `build_umn_lakes_models_dataframe`
+ - [x] **Objective 1.5**: Write `build_umn_lakes_models_row`
+ - [x] **Objective 1.6**: Write `compute_umn_lakes_model`
+ - [x] **Objective 1.7**: Write `build_X`
+ - [x] **Objective 1.8**: Write `build_y`
+ - [x] **Objective 1.9**: Write `build_fourier_basis`
+ - [x] **Objective 1.10**: Write `HANTS`
 
- - [x] **Objective 1.2**: Write `add_argument_umn_lakes_field` 
- - [x] **Objective 1.3**: Write `build_parser`
- - [x] **Objective 1.4**: Write `arguments_are_valid`
- - [x] **Objective 1.5**: Write `main`
- - [x] **Objective 1.6**: Write `build_umn_lakes_models_dataframe`
- - [x] **Objective 1.7**: Write `build_umn_lakes_models_row`
- - [x] **Objective 1.8**: Write `build_X`
- - [x] **Objective 1.9**: Write `build_y`
- - [x] **Objective 1.10**: Write `build_fourier_basis`
- - [x] **Objective 1.11**: Write `HANTS`
+- [ ] Objective 2.0: Swap Out Field/ID/Year groupby Key for Field/ID/Smoke groupby Key
 
-- [ ] Objective 2
