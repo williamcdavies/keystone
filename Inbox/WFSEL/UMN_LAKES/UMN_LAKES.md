@@ -301,4 +301,4 @@ flowchart LR
  - [x] **Objective 1.8**: Write `build_X`
  - [x] **Objective 1.9**: Write `build_y`
  - [x] **Objective 1.10**: Write `build_fourier_basis`
- - [ ] **Objective 1.11**: Write `HANTS`
+ - [x] **Objective 1.11**: Write `HANTS`
