@@ -302,3 +302,4 @@ The purpose of `compute_umn_lakes_models.py` is to apply `HANTS` for each logica
 
 **Objective 2**: Swap Out the default Field/ID/Year groupby Key for Field/ID/Smoke groupby Key
 
+- [ ] **Step 1** Categorise each observation as occurring in either a high smoke year ("HI") or a low smoke year ("LO")
