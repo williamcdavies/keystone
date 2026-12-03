@@ -267,15 +267,14 @@ UMN_HANTS_N_v_R:
 No apparent correlation between number of events between observations (N) and the change in observation metric (Delta).
 
 #### HANTS (Iteration 2)
-Of the available methodologies, HANTS appears to be the most promising. However, the previous iteration was limited by its ability to a. Therefore, a modular system of representing and solving the system, $\mathbf{y} = \matrix{X} \mathbf{ \beta }$, needs to be developed.
+Of the available methodologies, HANTS appears to be the most promising. However, the previous iteration was limited by its ability to apply the procedure across more than one grouping strategy. Therefore, a system of representing and solving the system, $\mathbf{y} = \matrix{X} \mathbf{ \beta }$, for dynamic grouping needs to be developed.
 
 ##### Overview
-
-HANTS modularity can be achieved by representing the 
+Dynamic grouping can be achieved by implementing a framework under which a groupby key can be swapped in/out:
 
 ```mermaid
 flowchart LR
-    S[Product DataFrame] --> |"pd.groupby()"| G_1[Group 1] & G_2[Group 2] & G_3[...] & G_4[Group N]
+    S[Product DataFrame] --> |"pd.groupby(KEY)"| G_1[Group 1] & G_2[Group 2] & G_3[...] & G_4[Group N]
     G_1 --> |"build_X()<br>build_y()<br>HANTS()"| M_1[Model 1]
     G_2 --> |"build_X()<br>build_y()<br>HANTS()"| M_2[Model 2]
     G_3 --> |"build_X()<br>build_y()<br>HANTS()"| M_3[...]
@@ -283,16 +282,12 @@ flowchart LR
     M_1 & M_2 & M_3 & M_4 --> E[Models DataFrame]
 ```
 
-
+`build_X`, `build_y`, and `HANTS` remain constant irrespective to the groupby key.
 
 ##### Development
-- [x] **Objective 1.0**: Write  `compute_umn_lakes_models.py`.
+- **Objective 1.0**: Write  `compute_umn_lakes_models.py`.
 
 The purpose of `compute_umn_lakes_models.py` is to compute a seasonal model for each logical group within `product_dataframe` for a given field (A4, CL, or SD). Grouping logic should be modular.
-
-Program Loop:
-
-
 
  - [x] **Objective 1.1**: Write `build_parser`
  - [x] **Objective 1.2**: Write `arguments_are_valid`
