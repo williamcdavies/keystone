@@ -269,12 +269,9 @@ No apparent correlation between number of events between observations (N) and th
 #### HANTS (Iteration 2)
 Of the available methodologies, HANTS appears to be the most promising. However, the previous iteration was limited in its modularity. Therefore, a modular system of representing and solving the system, $\mathbf{y} = \matrix{X} \mathbf{ \beta }$, needs to be developed.
 
-##### Development
-- [x] **Objective 1.0**: Write  `compute_umn_lakes_models.py`.
+##### Overview
 
-The purpose of `compute_umn_lakes_models.py` is to compute a seasonal model for each logical group within `product_dataframe` for a given field (A4, CL, or SD). Grouping logic should be modular.
-
-Program Loop:
+HANTS modularity can be implemented via a swappable groupby function. 
 
 ```mermaid
 flowchart LR
@@ -285,6 +282,17 @@ flowchart LR
     G_4 --> |"build_X()<br>build_y()<br>solve()"| M_4[Model n]
     M_1 & M_2 & M_3 & M_4 --> E[Models DataFrame]
 ```
+
+
+
+##### Development
+- [x] **Objective 1.0**: Write  `compute_umn_lakes_models.py`.
+
+The purpose of `compute_umn_lakes_models.py` is to compute a seasonal model for each logical group within `product_dataframe` for a given field (A4, CL, or SD). Grouping logic should be modular.
+
+Program Loop:
+
+
 
  - [x] **Objective 1.1**: Write `build_parser`
  - [x] **Objective 1.2**: Write `arguments_are_valid`
