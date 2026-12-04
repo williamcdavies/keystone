@@ -57,4 +57,5 @@ HYLAK_FIELDS = {
 }
 ```
 
-### 
+### Strategy
+In order to determine which lakes are present at each week within each group, I need to compute a season and interest range for each lake
