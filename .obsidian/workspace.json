@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "faf591ca92e86d5a",
+        "id": "7013e1e2f4d6c75c",
         "type": "tabs",
         "children": [
           {
-            "id": "ab7b810922a0cea5",
+            "id": "d22e45286fb3c8e0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
+                "file": "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -28,23 +28,23 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "UMN_LAKES"
+              "title": "ESA_LAKES"
             },
-            "group": "8cfe7376872a4e67"
+            "group": "9e6e404c5d21db31"
           }
         ]
       },
       {
-        "id": "7013e1e2f4d6c75c",
+        "id": "faf591ca92e86d5a",
         "type": "tabs",
         "children": [
           {
-            "id": "d22e45286fb3c8e0",
+            "id": "ab7b810922a0cea5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
+                "file": "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": true,
@@ -59,9 +59,9 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "UMN_LAKES"
+              "title": "ESA_LAKES"
             },
-            "group": "8cfe7376872a4e67"
+            "group": "9e6e404c5d21db31"
           }
         ]
       }
@@ -111,7 +111,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md"
+                "file": "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -133,12 +133,13 @@
       "switcher:Open quick switcher": false
     }
   },
-  "active": "49c165154e4af8a4",
+  "active": "d22e45286fb3c8e0",
   "lastOpenFiles": [
+    "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
+    "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md",
     "Inbox/WFSEL/ESA_LAKES",
     "Inbox/CUBE/CUBE.md",
     "Inbox/WFSEL/WFSEL – Project 1.md",
-    "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
     "Overdetermined systems.md",
     "Inbox/CUBE",
     "Inbox/SDL.md",
@@ -180,7 +181,6 @@
     "~/Documents/Projects",
     "~/Documents",
     "~",
-    "Inbox/cs457hw3",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
