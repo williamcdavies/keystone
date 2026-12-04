@@ -1,6 +1,6 @@
 ## Assessing HydroLAKES Field Distribution Similarity by Week
 
-To determine if by-week anomaly measurements can be compared, regression analysis must be used to assert distribution similarity by-week under HydroLAKES Field groupings. These groupings are defined using the following dictionary:
+To determine if by-week anomaly measurements can be compared, regression analysis must be used to assert distribution similarity by-week under HydroLAKES Field groupings:
 
 ```python
 HYLAK_FIELDS = {
