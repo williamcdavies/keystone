@@ -95,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 379.77721786499023,
-    "collapsed": true
+    "width": 379.77721786499023
   },
   "right": {
     "id": "98b5e3d33cf06115",
@@ -134,8 +133,9 @@
       "switcher:Open quick switcher": false
     }
   },
-  "active": "ab7b810922a0cea5",
+  "active": "49c165154e4af8a4",
   "lastOpenFiles": [
+    "Inbox/WFSEL/ESA_LAKES",
     "Inbox/CUBE/CUBE.md",
     "Inbox/WFSEL/WFSEL – Project 1.md",
     "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
@@ -172,7 +172,6 @@
     "Linear combinations.md",
     "Linear independence.md",
     "Entity component system (ECS).md",
-    "Preattentive attributes.md",
     "Inbox/WFSEL/UMN_LAKES/Resources",
     "Inbox/WFSEL/UMN_LAKES",
     "Inbox/WFSEL",
