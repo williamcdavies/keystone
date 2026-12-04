@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md",
+                "file": "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "ESA_LAKES"
+              "title": "UMN_LAKES"
             },
             "group": "9e6e404c5d21db31"
           }
@@ -44,7 +44,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md",
+                "file": "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": true,
@@ -59,7 +59,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "ESA_LAKES"
+              "title": "UMN_LAKES"
             },
             "group": "9e6e404c5d21db31"
           }
@@ -111,7 +111,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md"
+                "file": "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -135,8 +135,8 @@
   },
   "active": "d22e45286fb3c8e0",
   "lastOpenFiles": [
-    "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
     "Inbox/WFSEL/ESA_LAKES/ESA_LAKES.md",
+    "Inbox/WFSEL/UMN_LAKES/UMN_LAKES.md",
     "Inbox/WFSEL/ESA_LAKES",
     "Inbox/CUBE/CUBE.md",
     "Inbox/WFSEL/WFSEL – Project 1.md",
