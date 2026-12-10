@@ -299,6 +299,7 @@ The purpose of `compute_umn_lakes_models.py` is to apply `HANTS` for each logica
  - [x] **Steo 8**: Write `build_y`
  - [x] **Steo 9**: Write `build_fourier_basis`
  - [x] **Steo 10**: Write `HANTS`
+- [ ] 
 
 **Objective 2**: Swap Out the default Field/ID/Year groupby Key for Field/ID/Smoke groupby Key
 
